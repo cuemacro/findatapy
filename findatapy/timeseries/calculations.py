@@ -546,21 +546,19 @@ class Calculations(object):
     def calculate_signal_returns_with_tc_from_prices(self, signal_data_frame,
                                                      prices_data_frame, tc,
                                                      period_shift=1):
-        """Calculates the trading startegy returns for given signal and asset prices including
-        transaction costs (and roll costs)
+        """Calculates trading strategy returns from signals and asset prices,
+        including transaction costs.
 
         Parameters
         ----------
         signal_data_frame : DataFrame
             trading signals
-        price_data_frame: DataFrame
+        prices_data_frame : DataFrame
             price of asset to be traded
         tc : float
             transaction costs
         period_shift : int
             number of periods to shift signal
-        is_returns : bool (default: True)
-            is the series of returns (as opposed to prices)
 
         Returns
         -------
